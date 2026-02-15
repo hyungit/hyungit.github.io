@@ -9,11 +9,11 @@
 - 글 발행 후 검색엔진 인덱싱 요청:
   - IndexNow API로 Bing/Yandex 즉시 인덱싱 (아래 curl 명령 실행):
     ```bash
-    curl -X POST "https://api.indexnow.org/indexnow" -H "Content-Type: application/json" -d '{"host":"dss99911.github.io","key":"739e9dcd5dbd219665779e8ca983584f","keyLocation":"https://dss99911.github.io/739e9dcd5dbd219665779e8ca983584f.txt","urlList":["새글URL"]}'
+    curl -X POST "https://api.indexnow.org/indexnow" -H "Content-Type: application/json" -d '{"host":"hyungit.github.io","key":"739e9dcd5dbd219665779e8ca983584f","keyLocation":"https://hyungit.github.io/739e9dcd5dbd219665779e8ca983584f.txt","urlList":["새글URL"]}'
     ```
-  - `submit_sitemap` 도구로 `https://dss99911.github.io/sitemap.xml` 제출 (Google)
+  - `submit_sitemap` 도구로 `https://hyungit.github.io/sitemap.xml` 제출 (Google)
 
 ## 블로그 URL 형식
-블로그 글 공유 시 URL 형식: `https://dss99911.github.io/{categories}/{yyyy}/{MM}/{dd}/{파일명}.html`
+블로그 글 공유 시 URL 형식: `https://hyungit.github.io/{categories}/{yyyy}/{MM}/{dd}/{파일명}.html`
 - 예시: `_posts/knowledge/health/2026-01-05-vitamin-c.md`
-- URL: `https://dss99911.github.io/knowledge/health/2026/01/05/vitamin-c.html`
+- URL: `https://hyungit.github.io/knowledge/health/2026/01/05/vitamin-c.html`

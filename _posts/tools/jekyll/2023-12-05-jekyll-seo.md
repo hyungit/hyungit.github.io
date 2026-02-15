@@ -42,7 +42,7 @@ A `robots.txt` file tells search engine crawlers which pages or files the crawle
 User-agent: *
 Allow: /
 
-Sitemap: https://dss99911.github.io/sitemap.xml
+Sitemap: https://hyungit.github.io/sitemap.xml
 ```
 
 ## 4. Site Verification
